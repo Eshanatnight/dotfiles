@@ -1,8 +1,33 @@
 [
-    {
-        "bindings": {
-            "ctrl-left": "pane::GoBack",
-            "ctrl-right": "pane::GoForward"
-        }
-    }
+	{
+		"bindings": {
+			"ctrl-left": "pane::GoBack",
+			"ctrl-right": "pane::GoForward",
+		},
+	},
+	{
+		"context": "Editor && (vim_mode == normal || vim_mode == visual) && !VimWaiting && !menu",
+		"bindings": {
+			"l s": ["workspace::SendKeystrokes", "0"],
+			"l e": ["workspace::SendKeystrokes", "$"],
+			"space c d": "editor::Hover",
+			"space e": "workspace::ToggleLeftDock",
+			"space f e": "project_symbols::Toggle",
+			"space s": ["workspace::SendKeystrokes", "/"],
+			"down": ["workspace::SendKeystrokes", "j"],
+			"up": ["workspace::SendKeystrokes", "k"],
+		},
+	},
+	{
+		"context": "Editor && vim_mode == normal && !VimWaiting && !menu",
+		"bindings": {
+			"space f f": "file_finder::Toggle",
+		},
+	},
+	{
+		"context": "Editor && vim_mode == visual && !VimWaiting && !menu",
+		"bindings": {
+			"space /": ["workspace::SendKeystrokes", "g c"],
+		},
+	},
 ]

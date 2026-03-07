@@ -7,6 +7,7 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+	"relative_line_numbers": "enabled",
 	"theme": "Catppuccin Macchiato",
 	"base_keymap": "VSCode", // Possilbe Options VSCode, JetBrains, SublimeText, Atom
 	"buffer_font_family": "FiraCode Nerd Font",
@@ -22,7 +23,7 @@
 	// The factor to grow the active pane by. Defaults to 1.0
 	// which gives the same size as all other panes.
 	"active_pane_magnification": 1.0,
-	"vim_mode": false,
+	"vim_mode": true,
 	// Whether to show the informational hover box when moving the mouse
 	// over symbols in the editor.
 	"hover_popover_enabled": true,
