@@ -16,3 +16,5 @@
 	excludesFile = ~/.ignore
     editor = nvim -f
 
+[push]
+	autoSetupRemote = true

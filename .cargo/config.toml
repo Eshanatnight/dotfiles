@@ -1,5 +1,9 @@
 # .cargo/config.toml
 
+[profile.profiling]
+inherits = "release"
+debug = true
+
 [target.aarch64-apple-darwin]
 linker = "/usr/bin/clang" # path to linker
 rustflags = [
