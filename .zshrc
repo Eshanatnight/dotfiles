@@ -204,3 +204,10 @@ fi
 
 eval "$(fzf --zsh)"
 
+export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
+
+. "$HOME/.local/bin/env"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/kellsatnite/.local/bin:$PATH"
