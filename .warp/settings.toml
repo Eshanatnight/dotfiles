@@ -14,9 +14,7 @@ right_alt = false
 
 [appearance.themes]
 system_theme = false
-theme = {
-  custom = { name = "Catppuccin Mocha", path = "/Users/kellsatnite/.warp/themes/catppuccin_mocha.yml" },
-}
+theme = { custom = { name = "Catppuccin Mocha", path = "catppuccin_mocha.yml" } }
 
 [appearance.text]
 notebook_font_size = 14.0
