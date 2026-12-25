@@ -1,0 +1,32 @@
+# Author: SilentGlasses
+# Pack: The Multiverse Collection
+
+name: Dark Knight
+details: "darker"
+accent: "#d26937"
+background: "#0c1014"
+foreground: "#99d1ce"
+
+background_image:
+  path: 'dark_knight.png'
+  opacity: 20
+
+terminal_colors:
+  bright:
+    black: "#091f2e"
+    red: "#c23127"
+    green: "#2aa889"
+    yellow: "#edb443"
+    blue: "#1e6479"
+    magenta: "#888ca6"
+    cyan: "#33859E"
+    white: "#d3ebe9"
+  normal:
+    black: "#091f2e"
+    red: "#c23127"
+    green: "#2aa889"
+    yellow: "#edb443"
+    blue: "#1e6479"
+    magenta: "#888ca6"
+    cyan: "#33859E"
+    white: "#d3ebe9"
