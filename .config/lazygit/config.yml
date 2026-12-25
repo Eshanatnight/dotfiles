@@ -52,9 +52,10 @@ gui:
   animateExplosion: true # shows an explosion animation when nuking the working tree
   portraitMode: "always"
 git:
-  paging:
-    colorArg: always
-    useConfig: false
+  diffRenderers:
+    - colorArg: always
+      useConfig: false
+      type: rawGit
   commit:
     signOff: false
   merging:
@@ -72,7 +73,8 @@ git:
     showGraph: 'when-maximised'
     # displays the whole git graph by default in the commits panel (equivalent to passing the `--all` argument to `git log`)
     showWholeGraph: false
-  skipHookPrefix: WIP
+  skipHookPrefixes:
+    - WIP
   # The main branches. We colour commits green if they belong to one of these branches,
   # so that you can easily see which commits are unique to your branch (coloured in yellow)
   mainBranches: [master, main]
@@ -183,7 +185,7 @@ keybinding:
     viewResetOptions: 'D'
     fetch: 'f'
     toggleTreeView: '`'
-    openMergeTool: 'M'
+    openMergeOptions: 'M'
     openStatusFilter: '<c-b>'
   branches:
     createPullRequest: 'o'
@@ -217,7 +219,7 @@ keybinding:
     pasteCommits: 'v'
     tagCommit: 'T'
     checkoutCommit: '<space>'
-    resetCherryPick: '<c-R>'
+    resetCherryPick: 'R'
     copyCommitMessageToClipboard: '<c-y>'
     openLogMenu: '<c-l>'
     viewBisectOptions: 'b'
