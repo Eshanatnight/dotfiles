@@ -16,10 +16,23 @@
 [core]
 	excludesFile = ~/.ignore
     editor = nvim -f
+    pager = delta
 
 [push]
 	autoSetupRemote = true
 [gpg]
 	format = ssh
 [commit]
-	gpgsign = true
+    gpgsign = true
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true  # use n and N to move between diff sections
+    dark = true      # or light = true, or omit for auto-detection
+
+[merge]
+    conflictStyle = zdiff3
+[rebase]
+	updateRefs = true
