@@ -36,3 +36,6 @@
     conflictStyle = zdiff3
 [rebase]
 	updateRefs = true
+[rerere]
+	enabled = true
+	autoupdate = true
